@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deepak Bansal | Portfolio</title>
+  <meta name="description" content="Deepak Bansal, Mathura: B.Pharm, BCA and DNYS student.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <strong>Deepak Bansal</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#awards">Awards</a>
+      <a href="#internships">Internships</a>
+      <a href="#skills">Skills</a>
+      <a href="#goals">Goals</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" type="button">Dark mode</button>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      <img class="photo" src="images/deepak.webp" alt="Portrait of Deepak Bansal" width="881" height="1125">
+      <div>
+        <p id="greeting">Hello!</p>
+        <h1>Deepak Bansal</h1>
+        <p>Curiosity across disciplines. Purpose in every project.</p>
+        <p>I am an interdisciplinary student pursuing B.Pharm, BCA and DNYS. Mathura, Uttar Pradesh, India.</p>
+        <p><a href="https://www.linkedin.com/in/deepak-bansal-86a058425" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+        <button id="more-toggle" type="button" aria-expanded="false" aria-controls="more">Show education</button>
+      </div>
+      <div id="more" hidden>
+        <ul class="cards">
+          <li><strong>B.Pharm</strong>, Sanskriti University (2025–2029, pursuing)</li>
+          <li><strong>BCA (Online)</strong>, GLA University (2027–2029, pursuing)</li>
+          <li><strong>DNYS</strong>, Akhil Bharatiya Prakritik Chikitsa Parishad (2025–2028, pursuing)</li>
+          <li><strong>School</strong>: Class XII, CBSE (2025); Class X, UP Board (2023)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="awards">
+      <h2>Awards</h2>
+      <img id="slide" src="images/award1.svg" alt="100% merit, CliniWings National Level Talent Test on Regulatory Affairs, 2026">
+      <div class="row">
+        <button id="prev" type="button">Previous</button>
+        <span id="slide-count">1 / 4</span>
+        <button id="next" type="button">Next</button>
+      </div>
+    </section>
+
+    <section id="internships">
+      <h2>Internships</h2>
+      <div id="filters" class="wrap-row">
+        <button type="button" class="pill active" data-filter="all">All</button>
+        <button type="button" class="pill" data-filter="completed">Completed</button>
+        <button type="button" class="pill" data-filter="ongoing">Ongoing</button>
+      </div>
+      <ul id="intern-list" class="cards"></ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <input id="skill-search" type="search" aria-label="Search skills" placeholder="Search skills, e.g. web">
+      <ul id="skill-list" class="cards"></ul>
+    </section>
+
+    <section id="goals">
+      <h2>My Learning Goals</h2>
+      <p>Add, tick off or remove goals. Changes are saved in this browser only.</p>
+      <form id="todo-form" class="row">
+        <input id="todo-input" type="text" aria-label="New goal" placeholder="Add a goal" maxlength="80">
+        <button type="submit">Add</button>
+      </form>
+      <ul id="todo-list"></ul>
+      <p id="todo-count"></p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:bansal21deepak@gmail.com">bansal21deepak@gmail.com</a></p>
+      <p>Pressing Send opens your email app with the message filled in.</p>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" type="text" autocomplete="name" aria-describedby="name-error">
+        <small class="error" id="name-error" aria-live="polite"></small>
+        <label for="email">Email</label>
+        <input id="email" type="email" autocomplete="email" aria-describedby="email-error">
+        <small class="error" id="email-error" aria-live="polite"></small>
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" maxlength="500" aria-describedby="message-error"></textarea>
+        <small id="char-count">0 / 500</small>
+        <small class="error" id="message-error" aria-live="polite"></small>
+        <button type="submit">Send</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year"></span> Deepak Bansal, Mathura</footer>
+</body>
+</html>
